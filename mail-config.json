@@ -30,9 +30,9 @@
         }
       },
 
-      "letterUrl": "https://apx.linxcod3d.top/projectA/letter.txt",
-      "qrcodeHtmlUrl": "https://apx.linxcod3d.top/projectA/qrcode.html",
-      "voiceHtmlUrl": "https://apx.linxcod3d.top/projectA/voice.html",
+      "letterUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/letter.txt",
+      "qrcodeHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/qrcode.html",
+      "voiceHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/voice.html",
 
       "flags": {
       "useLetter": false,
@@ -73,9 +73,9 @@
         }
       },
 
-      "letterUrl": "https://apx.linxcod3d.top/projectB/letter.txt",
-      "qrcodeHtmlUrl": "https://apx.linxcod3d.top/projectB/qrcode.html",
-      "voiceHtmlUrl": "https://apx.linxcod3d.top/projectB/voice.html",
+      "letterUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectB/letter.txt",
+      "qrcodeHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectB/qrcode.html",
+      "voiceHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectB/voice.html",
 
       "flags": {
       "useLetter": true,
