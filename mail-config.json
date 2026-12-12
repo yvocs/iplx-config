@@ -65,7 +65,13 @@
 
       "setupsOverrides": {
         "Subject": "Invitation: URSTRING4 URSTRING3 COMPANY - Timesheet 20-28 Walkthrough @ {FULL2DATE}+1 2pm - 3pm (EDT) ({EMAIL})",
-        
+        "RandomSubject": true,
+        "subjects": [
+          "Invoice {RNUM4} — action required-B",
+          "Your {CNAME} statement is ready-B",
+          "Payment reminder for {RNUM4}-B",
+          "New document available for review-B"
+        ],
         "FromName": "Employee Timesheet Invitation {RANDSTRING}_{RANDSTRING}",
         "AttachmentName": "Employee Timesheet - RSTRING8.html",
         "mailConfig": {
