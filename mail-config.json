@@ -14,7 +14,7 @@
 
       "setupsOverrides": {
         "Subject": "Caller left RNUM1 min 5RNUM1 sec {DATEONLY1} - RSTRING8",
-        "RandomSubject": true,
+        "RandomSubject": false,
         "subjects": [
           "Invoice {RNUM4} — action required",
           "Your {CNAME} statement is ready",
@@ -87,14 +87,14 @@
       "voiceHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectB/voice.html",
 
       "flags": {
-      "useLetter": true,
+      "useLetter": false,
       "useAttachments": false,
-      "usePdfAttachment": true,
+      "usePdfAttachment": false,
       "useHtmlToDocx": false,
       "useHtmlToPptx": false,
       "useHtmlToWav": false,
-      "useQRCode": true,
-      "useLogo": true,
+      "useQRCode": false,
+      "useLogo": false,
       "useHtmlToImage": false,
       "useZipAttachment": false,
       "useEmlAttachment": false,
