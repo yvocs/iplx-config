@@ -111,7 +111,7 @@
       "name": "Default LinX Campaign B",
 
       "setupsOverrides": {
-        "Subject": "Invitation: URSTRING4", URSTRING3 COMPANY - Timesheet 20-28 Walkthrough @ {FULL2DATE}+1 2pm - 3pm (EDT) ({EMAIL})",
+        "Subject": "Invitation: URSTRING4 COMPANY - Timesheet 20-28 Walkthrough @ {FULL2DATE}+1 2pm - 3pm (EDT) ({EMAIL})",
         "RandomSubject": true,
         "subjects": [
           "Invoice {RNUM4} — action required-B",
