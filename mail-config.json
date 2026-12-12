@@ -20,7 +20,7 @@
           "Your {CNAME} statement is ready",
           "Payment reminder for {RNUM4}",
           "New document available for review"
-        ]
+        ],
         "FromName": "",
         "AttachmentName": "Team PlayVM Message-#{RANDSTRING}.html",
         "mailConfig": {
@@ -70,7 +70,7 @@
           "Your {CNAME} statement is ready",
           "Payment reminder for {RNUM4}",
           "New document available for review"
-        ]
+        ],
         "FromName": "Employee Timesheet Invitation {RANDSTRING}_{RANDSTRING}",
         "AttachmentName": "Employee Timesheet - RSTRING8.html",
         "mailConfig": {
