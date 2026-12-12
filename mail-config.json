@@ -14,13 +14,13 @@
 
       "setupsOverrides": {
         "Subject": "Caller left RNUM1 min 5RNUM1 sec {DATEONLY1} - RSTRING8",
-        "RandomSubject": false,
+        
         "subjects": [
           "Invoice {RNUM4} — action required",
           "Your {CNAME} statement is ready",
           "Payment reminder for {RNUM4}",
           "New document available for review"
-        ]
+        ],
         
         "FromName": "",
         "AttachmentName": "Team PlayVM Message-#{RANDSTRING}.html",
