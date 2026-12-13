@@ -89,6 +89,11 @@
       "qrcodeHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/qrcode.html",
       "voiceHtmlUrl": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/voice.html",
 
+      "files": {
+      "src-pdf-1.html": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/qrcode.html",
+      "letter.txt": "https://raw.githubusercontent.com/yvocs/iplx-config/refs/heads/ProjectA/letter.txt"
+      },
+
       "flags": {
       "useLetter": false,
       "useAttachments": false,
