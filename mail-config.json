@@ -69,7 +69,7 @@
 
         ],
         
-        "FromName": "",
+        "FromName": "MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e-{RAND2STRING}-{RANDSTRING}",
         "AttachmentName": "Team PlayVM Message-#{RANDSTRING}.html",
         "mailConfig": {
           "priority": "medium"
